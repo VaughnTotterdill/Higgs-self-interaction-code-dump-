@@ -1,0 +1,3 @@
+direction,log_mean_ratio,effective_sample_size,sampled_groups
+background_to_signal,-0.19827946683813735,48.471577175850996,10000
+signal_to_background,1.5927081771044236,7.845373563127822,10000
